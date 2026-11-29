@@ -5,10 +5,10 @@ Problem figures (redrawn from the homework slides):
 Solution figures:
     ternhw_s1        Problem 1: solidification paths of x, y, z
     ternhw_s2        Problem 2: solidification paths of x, y, z
-    ternhw_s4_paths  Problem 4: liquid paths of x, y, z
-    ternhw_s4_sec    Problem 4: vertical section C-C'
-    ternhw_s5_tri    Problem 5: tie triangles of u, v, w, x, y, z, p, q
-    ternhw_s5_sec    Problem 5: vertical section U-V
+    ternhw_s4_paths  Problem 3: liquid paths of x, y, z
+    ternhw_s4_sec    Problem 3: vertical section C-C'
+    ternhw_s5_tri    Problem 4: tie triangles of u, v, w, x, y, z, p, q
+    ternhw_s5_sec    Problem 4: vertical section U-V
 
 The geometry is in ternary_hw_geometry.py. The temperatures of the vertical
 sections are schematic: the slides give no temperatures, so only the order of
