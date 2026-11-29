@@ -1,0 +1,213 @@
+%% ============================================================
+%%  STANDARD PREAMBLE (article, lecture notes) -- Homework of
+%%  units 5-8 of the phase-diagram course (2022): ternary
+%%  projections, problems and solutions
+%% ============================================================
+
+% ---------- Document class and page layout ----------
+\documentclass[11pt]{article}      % Basic document type, 11pt body text
+\usepackage[margin=1in]{geometry}  % Sets page margins to 1 inch on all sides
+
+% ---------- Paragraph style ----------
+\usepackage{setspace}              % Lets you set the line spacing of the whole document
+\setstretch{1.2}                   % Line spacing factor: 1.0 = single (default), 1.2 = slightly airy, 1.5 = very loose
+\setlength{\parindent}{2em}        % First-line indent of each paragraph
+\setlength{\parskip}{1\baselineskip} % Extra vertical gap between paragraphs
+\setlength{\emergencystretch}{3em}  % Extra stretch so long inline math breaks without overfull lines
+
+% ---------- Math ----------
+\usepackage{amsmath,amssymb}       % Core math: align, cases, \text{}, \boxed{}, plus extra symbols (\mathbb, \hbar, ...)
+
+% ---------- Figures and tables ----------
+\usepackage{graphicx}              % \includegraphics for the pre-built figures in figures/
+\usepackage{float}                 % [H] keeps each figure at its place in the text
+\usepackage{needspace}             % keeps a problem and its figure on one page
+
+% ---------- Colors and boxes ----------
+\usepackage{xcolor}                % Lets you use colors (\textcolor{red}{...})
+
+% ---------- Text layout ----------
+\usepackage{indentfirst}           % Indents the first paragraph after a heading (article class skips it by default)
+
+% ---------- Hyperlinks (load last) ----------
+\usepackage[hidelinks]{hyperref}   % Clickable TOC, \ref, \eqref, \cite; hidelinks = no colored text or boxes
+
+% ---------- Equation numbering ----------
+\numberwithin{equation}{section}   % Equation counter resets in each section
+\renewcommand{\theequation}{\thesection.\arabic{equation}} % Displays numbers as section.equation, e.g. (2.3)
+
+% ---------- Figure references in the style of the writing guide ----------
+\newcommand{\figref}[1]{Fig.~\ref{#1}}
+
+% ---------- Title block ----------
+\title{Phase Diagrams: Ternary Homework (Units 5--8) with Solutions}
+\author{Duy M. Dao}
+\date{\today}                      % Compile date; replace with a fixed date if you prefer
+
+\begin{document}
+\maketitle                         % Prints title, author, date
+
+% ============================================================
+\section{Problems}
+% ============================================================
+
+\needspace{300pt}
+\paragraph{Problem 1.}
+Illustrate the paths of the solid and liquid phases during the solidification of the alloys $x$, $y$ and $z$ in \figref{fig:th-p1}.
+Show tie lines and tie triangles.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_p1}
+\caption{Projection of Problem~1. Thick curve: liquid of the three-phase equilibrium, with the arrow toward falling temperature. Dotted curve: $\alpha$ of this equilibrium. Dashed curve: $\beta$.}
+\label{fig:th-p1}
+\end{figure}
+
+\needspace{300pt}
+\paragraph{Problem 2.}
+Illustrate the paths of the solid and liquid phases during the solidification of the alloys $x$, $y$ and $z$ in \figref{fig:th-p2}.
+Show tie lines and tie triangles.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_p2}
+\caption{Projection of Problem~2. Thick curve: liquid of the three-phase equilibrium, with the arrow toward falling temperature. Dotted curves: $\alpha$ (near $A$) and $\beta$ of this equilibrium.}
+\label{fig:th-p2}
+\end{figure}
+
+\needspace{300pt}
+\paragraph{Problem 3.}
+Draw the vertical section along $CC'$ in \figref{fig:th-p4}, and give the liquid paths of the alloys $x$, $y$ and $z$.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_p4}
+\caption{Projection of Problem~3. Thick curves: liquid curves meeting at $E$. Thin curves: solid phases of the three-phase equilibria. Triangle $\alpha\beta\gamma$: four-phase plane at $T_E$.}
+\label{fig:th-p4}
+\end{figure}
+
+\needspace{320pt}
+\paragraph{Problem 4.}
+Draw the vertical section along $UV$ in \figref{fig:th-p5}.
+For each of the alloys $x$, $y$, $z$, $u$, $v$, $w$, $p$ and $q$, give one tie triangle in each three-phase region through which the alloy passes.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_p5}
+\caption{Projection of Problem~4. Thick curves: liquid curves meeting at $Q$, with arrows toward falling temperature. Dashed curves: solid phases of the three-phase equilibria. Quadrilateral $\alpha\beta Q\gamma$: four-phase plane at $T_Q$.}
+\label{fig:th-p5}
+\end{figure}
+
+% ============================================================
+\section{Solutions}
+% ============================================================
+
+\subsection{Problem 1}
+
+\paragraph{Solidification paths.}
+The liquid curve lies between the $\alpha$ and $\beta$ curves, so the three-phase reaction is the eutectic $L \to \alpha + \beta$.
+Figure~\ref{fig:th-s1} shows the paths.
+\begin{itemize}
+    \item $x$: $L \to L + \alpha \to \alpha$.
+    \item $y$: $L \to L + \alpha \to L + \alpha + \beta \to \alpha + \beta$.
+    \item $z$: $L \to L + \beta \to L + \alpha + \beta \to \alpha + \beta$.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_s1}
+\caption{Solidification paths for Problem~1. Thick arrow: liquid. Dashed curves: solid phases. Thin line through the alloy: tie line. Gray triangle: tie triangle. Thin line between the $\alpha$ and $\beta$ curves: last tie line $\alpha$--$\beta$.}
+\label{fig:th-s1}
+\end{figure}
+
+\subsection{Problem 2}
+
+\paragraph{Solidification paths.}
+The $\beta$ curve lies between the $\alpha$ curve and the liquid curve, so the three-phase reaction is the peritectic $L + \alpha \to \beta$.
+Figure~\ref{fig:th-s2} shows the paths.
+\begin{itemize}
+    \item $x$: $L \to L + \alpha \to \alpha$.
+    \item $y$: $L \to L + \alpha \to L + \alpha + \beta \to \alpha + \beta$. The liquid is used up in the peritectic reaction.
+    \item $z$: $L \to L + \alpha \to L + \alpha + \beta \to L + \beta \to \beta$. The $\alpha$ is used up, and the liquid leaves the liquid curve.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_s2}
+\caption{Solidification paths for Problem~2, with the line styles of \figref{fig:th-s1}. In (c), thin line from the $\beta$ curve to the liquid curve: tie line $\beta$--$L$ at the end of the peritectic reaction.}
+\label{fig:th-s2}
+\end{figure}
+
+\subsection{Problem 3}
+
+\paragraph{Liquid paths.}
+All three alloys lie in the primary field of $\alpha$ (\figref{fig:th-s4p}).
+\begin{itemize}
+    \item $x$: the liquid reaches the curve $L + \alpha + \beta$ and stops before $E$. Final phases $\alpha + \beta$.
+    \item $y$: the liquid reaches the curve $L + \alpha + \beta$ and follows the curve to $E$. Final phases $\alpha + \beta + \gamma$.
+    \item $z$: the liquid reaches the curve $L + \alpha + \gamma$ and follows the curve to $E$. Final phases $\alpha + \beta + \gamma$.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_s4_paths}
+\caption{Liquid paths of the alloys of Problem~3 (thick arrows). Gray line: section $CC'$.}
+\label{fig:th-s4p}
+\end{figure}
+
+\paragraph{Vertical section.}
+Figure~\ref{fig:th-s4s} shows the section along $CC'$, with schematic temperatures.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_s4_sec}
+\caption{Schematic vertical section along $CC'$ of Problem~3. Thick curve: liquidus. Horizontal line: $L \to \alpha + \beta + \gamma$ at $T_E$.}
+\label{fig:th-s4s}
+\end{figure}
+
+\subsection{Problem 4}
+
+\paragraph{Tie triangles.}
+The four-phase reaction at $Q$ is the transition reaction $L + \alpha \to \beta + \gamma$.
+Table~\ref{tab:th-uv} lists the three-phase regions of each alloy, and \figref{fig:th-s5t} shows one tie triangle for each region.
+
+\begin{table}[H]
+\centering
+\caption{Three-phase regions passed by the alloys of Problem~4.}
+\label{tab:th-uv}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{ll}
+    \hline
+    Alloy & Regions on cooling \\
+    \hline
+    $u$ & $L$, $L + \gamma$, $L + \alpha + \gamma$, $\alpha + \gamma$ \\
+    $v$ & $L$, $L + \gamma$, $L + \alpha + \gamma$, $T_Q$, $\alpha + \beta + \gamma$ \\
+    $w$ & $L$, $L + \gamma$, $L + \alpha + \gamma$, $T_Q$, $L + \beta + \gamma$, $\beta + \gamma$ \\
+    $x$ & $L$, $L + \alpha$, $L + \alpha + \gamma$, $T_Q$, $L + \beta + \gamma$, $\beta + \gamma$ \\
+    $y$ & $L$, $L + \alpha$, $L + \alpha + \beta$, $T_Q$, $L + \beta + \gamma$, $\beta + \gamma$ \\
+    $z$ & $L$, $L + \alpha$, $L + \alpha + \beta$, $L + \beta$, $L + \beta + \gamma$, $\beta + \gamma$ \\
+    $p$ & $L$, $L + \alpha$, $L + \alpha + \beta$, $L + \beta$, $\beta$ \\
+    $q$ & $L$, $L + \beta$, $\beta$ (no three-phase region) \\
+    \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_s5_tri}
+\caption{Tie triangles of the alloys of Problem~4 (gray). Open circle: alloy. (h) Tie line of $L + \beta$ for $q$.}
+\label{fig:th-s5t}
+\end{figure}
+
+\paragraph{Vertical section.}
+Figure~\ref{fig:th-s5s} shows the section along $UV$, with schematic temperatures.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/ternhw_s5_sec}
+\caption{Schematic vertical section along $UV$ of Problem~4. Thick curve: liquidus. Horizontal line: $L + \alpha \to \beta + \gamma$ at $T_Q$.}
+\label{fig:th-s5s}
+\end{figure}
+
+\end{document}
