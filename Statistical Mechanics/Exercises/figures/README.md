@@ -44,3 +44,19 @@ Regenerate after changing a coordinate:
     ./build.sh ternhw_p1 ternhw_p2 ternhw_p4 ternhw_p5 ternhw_s1 ternhw_s2 ternhw_s4_paths ternhw_s4_sec ternhw_s5_tri ternhw_s5_sec
 
 The temperatures of the two vertical sections are schematic, because the projections give none.
+
+## Quiz 2 figures
+
+The `quiz2_*` figures belong to `quiz2.tex` (Quiz 2 of the phase-diagram course, 2021).
+
+- `quiz2_p1`, `quiz2_p2`, `quiz2_p3` — the three problem diagrams (class II projection, Fe–Mn–Ti isotherm at 1000 °C, Fe–Fe3C–Si sketch)
+- `quiz2_s1_paths`, `quiz2_s1_sec` — liquid paths with tie triangles and the isopleth BB′ (Problem 1)
+- `quiz2_s2_iso`, `quiz2_s2_liq` — marked phase regions and the guessed liquidus (Problem 2)
+- `quiz2_s3_proj`, `quiz2_s3_sec` — cast iron location, liquid path and the vertical section at constant Si (Problem 3)
+- `quiz2_geometry.py` — coordinates and tie-triangle families; `make_quiz2_figs.py` — writes the TikZ
+
+The three-phase regions of the vertical sections are computed from the tie-triangle families with
+schematic temperatures; liquidus, solidus and solvus lines between them are drawn schematically.
+
+    python3 make_quiz2_figs.py
+    ./build.sh quiz2_p1 quiz2_p2 quiz2_p3 quiz2_s1_paths quiz2_s1_sec quiz2_s2_iso quiz2_s2_liq quiz2_s3_proj quiz2_s3_sec

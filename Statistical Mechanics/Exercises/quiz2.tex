@@ -1,0 +1,212 @@
+%% ============================================================
+%%  STANDARD PREAMBLE (article, lecture notes) -- Quiz 2 of the
+%%  phase-diagram course (2021): ternary diagrams,
+%%  problems and solutions
+%% ============================================================
+
+% ---------- Document class and page layout ----------
+\documentclass[11pt]{article}      % Basic document type, 11pt body text
+\usepackage[margin=1in]{geometry}  % Sets page margins to 1 inch on all sides
+
+% ---------- Paragraph style ----------
+\usepackage{setspace}              % Lets you set the line spacing of the whole document
+\setstretch{1.2}                   % Line spacing factor: 1.0 = single (default), 1.2 = slightly airy, 1.5 = very loose
+\setlength{\parindent}{2em}        % First-line indent of each paragraph
+\setlength{\parskip}{1\baselineskip} % Extra vertical gap between paragraphs
+\setlength{\emergencystretch}{3em}  % Extra stretch so long inline math breaks without overfull lines
+
+% ---------- Math ----------
+\usepackage{amsmath,amssymb}       % Core math: align, cases, \text{}, \boxed{}, plus extra symbols (\mathbb, \hbar, ...)
+
+% ---------- Figures and tables ----------
+\usepackage{graphicx}              % \includegraphics for the pre-built figures in figures/
+\usepackage{float}                 % [H] keeps each figure at its place in the text
+\usepackage{needspace}             % keeps a problem and its figure on one page
+
+% ---------- Colors and boxes ----------
+\usepackage{xcolor}                % Lets you use colors (\textcolor{red}{...})
+
+% ---------- Text layout ----------
+\usepackage{indentfirst}           % Indents the first paragraph after a heading (article class skips it by default)
+
+% ---------- Hyperlinks (load last) ----------
+\usepackage[hidelinks]{hyperref}   % Clickable TOC, \ref, \eqref, \cite; hidelinks = no colored text or boxes
+
+% ---------- Equation numbering ----------
+\numberwithin{equation}{section}   % Equation counter resets in each section
+\renewcommand{\theequation}{\thesection.\arabic{equation}} % Displays numbers as section.equation, e.g. (2.3)
+
+% ---------- Figure references in the style of the writing guide ----------
+\newcommand{\figref}[1]{Fig.~\ref{#1}}
+
+% ---------- Title block ----------
+\title{Phase Diagrams: Quiz 2 with Solutions}
+\author{Duy M. Dao}
+\date{\today}                      % Compile date; replace with a fixed date if you prefer
+
+\begin{document}
+\maketitle                         % Prints title, author, date
+
+% ============================================================
+\section{Problems}
+% ============================================================
+
+\needspace{330pt}
+\paragraph{Problem 1.}
+For the class~II reaction in \figref{fig:q2-p1}, draw the isopleth $BB'$ and show the composition paths of the liquid during the solidification of the alloys $u$, $v$, $w$, $x$, $y$ and $z$.
+Mark typical tie triangles of the different three-phase regions on the figure.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_p1}
+\caption{Projection of Problem~1. Thick curves: liquid curves meeting at $Q$, with arrows toward falling temperature. Dotted curves: solid phases of the three-phase equilibria. Quadrilateral $\alpha\beta Q\gamma$: four-phase plane.}
+\label{fig:q2-p1}
+\end{figure}
+
+\needspace{360pt}
+\paragraph{Problem 2.}
+Figure~\ref{fig:q2-p2} shows an isotherm of the Fe--Mn--Ti phase diagram at 1000\,$^\circ$C.
+\begin{enumerate}
+    \item Give the meaning of the curves and lines.
+    \item Find all two-phase and three-phase regions and mark their phases on the figure.
+    \item Guess the liquidus linked with the three-phase regions.
+    \item Decide whether a four-phase reaction is linked with this isotherm, and if so, give the reaction.
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_p2}
+\caption{Isotherm of the Fe--Mn--Ti system at 1000\,$^\circ$C, redrawn from the quiz. Light gray: single-phase regions. Dark gray: three-phase regions. Thin lines: tie lines.}
+\label{fig:q2-p2}
+\end{figure}
+
+\needspace{330pt}
+\paragraph{Problem 3.}
+Figure~\ref{fig:q2-p3} shows the Fe--Fe$_3$C--Si system.
+\begin{enumerate}
+    \item Find a typical cast iron and give its composition.
+    \item Mark its rough location in the diagram.
+    \item Draw a vertical section through this alloy, parallel to the side Fe--Fe$_3$C.
+    \item Discuss its solidification and show the liquid path.
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_p3}
+\caption{Fe-rich part of the Fe--Fe$_3$C--Si system, redrawn from the sketch of the quiz ($C_m$: cementite Fe$_3$C). Thick curves: liquid curves meeting at $K$, with arrows toward falling temperature. Dashed curves with arrows: solid phases of the three-phase equilibria.}
+\label{fig:q2-p3}
+\end{figure}
+
+% ============================================================
+\section{Solutions}
+% ============================================================
+
+\subsection{Problem 1}
+
+\paragraph{Liquid paths.}
+The four-phase reaction at $Q$ is $L + \alpha \to \beta + \gamma$.
+\begin{itemize}
+    \item $u$: $L \to L + \alpha \to L + \alpha + \gamma \to \alpha + \gamma$. The liquid stops on the curve $L + \alpha + \gamma$ before $Q$.
+    \item $v$: $L \to L + \alpha \to L + \alpha + \gamma \to Q \to \alpha + \beta + \gamma$.
+    \item $w$: $L \to L + \alpha \to L + \alpha + \beta \to Q \to \alpha + \beta + \gamma$.
+    \item $x$: $L \to L + \alpha \to L + \alpha + \beta \to Q \to L + \beta + \gamma \to \beta + \gamma$.
+    \item $y$: $L \to L + \alpha \to L + \alpha + \beta \to L + \beta \to L + \beta + \gamma \to \beta + \gamma$. The $\alpha$ is used up before $Q$, and the liquid leaves the curve.
+    \item $z$: $L \to L + \beta \to L + \beta + \gamma \to \beta + \gamma$.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_s1_paths}
+\caption{Liquid paths (thick arrows) and tie triangles (gray) of the alloys of Problem~1. Gray line: isopleth $BB'$.}
+\label{fig:q2-s1p}
+\end{figure}
+
+\paragraph{Isopleth.}
+Figure~\ref{fig:q2-s1s} shows the isopleth $BB'$, with schematic temperatures.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_s1_sec}
+\caption{Schematic isopleth $BB'$ of Problem~1. Thick curve: liquidus. Horizontal line: $L + \alpha \to \beta + \gamma$ at $T_Q$.}
+\label{fig:q2-s1s}
+\end{figure}
+
+\subsection{Problem 2}
+
+\paragraph{Meaning of the curves and lines.}
+The shaded areas are single-phase regions, and their boundaries are the solubility limits of these phases at 1000\,$^\circ$C.
+The thin straight lines are tie lines of two-phase regions.
+The dark triangles are three-phase regions, whose corners give the compositions of the three phases.
+The dotted line is an estimated boundary of the (Fe,Mn) solid solution.
+
+\paragraph{Phase regions.}
+The single-phase regions are the (Fe,Mn) solid solution, the Laves phase $\lambda$ (TiMn$_2$--TiFe$_2$), TiFe, TiMn and $(\beta\text{Ti})$.
+Figure~\ref{fig:q2-s2i} marks all regions.
+\begin{itemize}
+    \item Two-phase regions: (Fe,Mn)$+\lambda$, $\lambda$+TiFe, TiFe+$(\beta\text{Ti})$, $\lambda$+TiMn, TiMn+$(\beta\text{Ti})$ and $\lambda$+$(\beta\text{Ti})$.
+    \item Three-phase regions: $\lambda$+TiMn+$(\beta\text{Ti})$ and $\lambda$+TiFe+$(\beta\text{Ti})$.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_s2_iso}
+\caption{Phase regions of the 1000\,$^\circ$C isotherm of Problem~2.}
+\label{fig:q2-s2i}
+\end{figure}
+
+\paragraph{Liquidus.}
+In the binary system Fe--Ti, TiFe forms by the peritectic $L + \text{TiFe}_2 \to \text{TiFe}$ ($p_1$, 1317\,$^\circ$C), and the eutectic $L \to \text{TiFe} + (\beta\text{Ti})$ follows ($e_1$, 1085\,$^\circ$C).
+TiMn was assumed to form in the same way on the side Mn--Ti ($p_2$, $e_2$).
+The narrow region $\lambda$+$(\beta\text{Ti})$ between the two triangles indicates a quasi-binary eutectic $L \to \lambda + (\beta\text{Ti})$, with a saddle point $e_{\max}$ on its liquid curve.
+Figure~\ref{fig:q2-s2l} shows the guessed liquidus of the Ti-rich corner.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_s2_liq}
+\caption{Guessed liquidus projection of the Ti-rich corner of Problem~2. Arrows: falling temperature. Gray: three-phase triangles at 1000\,$^\circ$C. Dashed line: quasi-binary $\lambda$--$(\beta\text{Ti})$.}
+\label{fig:q2-s2l}
+\end{figure}
+
+\paragraph{Four-phase reactions.}
+Yes.
+Each solid three-phase triangle is left over from a four-phase reaction with liquid above 1000\,$^\circ$C.
+With the liquidus of \figref{fig:q2-s2l}, the reactions are the transition reactions
+\begin{equation*}
+    U_1:\ L + \lambda \to \text{TiFe} + (\beta\text{Ti}),
+    \qquad
+    U_2:\ L + \lambda \to \text{TiMn} + (\beta\text{Ti}).
+\end{equation*}
+If the liquid curves from $e_1$ and $e_2$ rise into the ternary system, the reactions are instead the ternary eutectics $L \to \lambda + \text{TiFe} + (\beta\text{Ti})$ and $L \to \lambda + \text{TiMn} + (\beta\text{Ti})$. The isotherm alone does not decide between the two.
+
+\subsection{Problem 3}
+
+\paragraph{Composition and location.}
+A typical gray cast iron is Fe--3.4\,C--2.0\,Si (wt\,\%), with the carbon equivalent $C + \text{Si}/3 \approx 4.1$\,wt\,\%, slightly hypoeutectic.
+The alloy lies in the primary field of $\gamma$, just on the low-carbon side of the curve $L \to \gamma + C_m$ (\figref{fig:q2-s3p}).
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_s3_proj}
+\caption{Location of the cast iron, liquid path (thick arrow) and one tie triangle of $L + \gamma + C_m$ (gray) in the diagram of Problem~3. Gray line: vertical section at constant Si.}
+\label{fig:q2-s3p}
+\end{figure}
+
+\paragraph{Vertical section.}
+Figure~\ref{fig:q2-s3s} shows the section at constant Si, with schematic temperatures.
+
+\begin{figure}[H]
+\centering
+\includegraphics{figures/quiz2_s3_sec}
+\caption{Schematic vertical section of Problem~3 at constant Si, parallel to Fe--Fe$_3$C. Thick curve: liquidus. Horizontal line: $L + \alpha \to \gamma + C_m$ at $T_K$. Vertical line: cast iron.}
+\label{fig:q2-s3s}
+\end{figure}
+
+\paragraph{Solidification.}
+\begin{itemize}
+    \item $L \to L + \gamma$: primary austenite forms, and the liquid moves away from $\gamma$ toward the curve $L \to \gamma + C_m$.
+    \item $L + \gamma + C_m$: the eutectic reaction $L \to \gamma + \text{Fe}_3\text{C}$ (ledeburite) runs over a temperature interval, and the liquid follows the curve in the direction of the arrow until the liquid is used up.
+    \item $\gamma + \text{Fe}_3\text{C}$: at lower temperature, $\gamma$ decomposes into $\alpha + \text{Fe}_3\text{C}$ (pearlite), again over a temperature interval.
+\end{itemize}
+This path is the metastable one of the diagram and gives white iron. Silicon promotes graphite, so the real gray iron follows the stable Fe--C--Si system with graphite in place of Fe$_3$C.
+
+\end{document}
