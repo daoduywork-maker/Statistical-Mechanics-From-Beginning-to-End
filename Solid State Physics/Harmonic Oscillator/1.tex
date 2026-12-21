@@ -7,7 +7,7 @@ The one-dimensional quantum harmonic oscillator of mass $m$ and angular frequenc
 \begin{align*}
     \hat{\mathcal H}=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}+\frac{1}{2}m\omega^2 x^2=\frac{\hat p^2}{2m}+\frac{1}{2}m\omega^2\hat x^2
 \end{align*}
-The sum of two squares suggests the factorization
+Naturally, one is tempted to factorize the sum of two squares as
 \begin{align*}
     \hat{\mathcal H}=\frac{m}{2}\bigg(\frac{\hat p}{m}+i\omega\hat x\bigg)\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg)+\hat C
 \end{align*}
@@ -32,40 +32,40 @@ which holds for every $\phi$, so that
 \end{align}
 
 \subsection{Raising and Lowering Operators}
-The two factors define the operators
+The two factors, divided by $\sqrt{\hbar\omega}$ to make them dimensionless, define the operators
 \begin{align*}
-    \hat a&=\sqrt{\frac{m}{2}}\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg) \\
-    \hat a^\dagger&=\sqrt{\frac{m}{2}}\bigg(\frac{\hat p}{m}+i\omega\hat x\bigg)
+    \hat a&=\sqrt{\frac{m}{2\hbar\omega}}\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg) \\
+    \hat a^\dagger&=\sqrt{\frac{m}{2\hbar\omega}}\bigg(\frac{\hat p}{m}+i\omega\hat x\bigg)
 \end{align*}
 where $\hat a^\dagger$ is the Hermitian conjugate of $\hat a$ because $\hat x$ and $\hat p$ are Hermitian. Substituting Eq.~\eqref{eq:ho-xp} into the factorized Hamiltonian gives
 \begin{align}
-    \boxed{\hat{\mathcal H}=\hat a^\dagger\hat a +\frac{1}{2}\hbar\omega}
+    \boxed{\hat{\mathcal H}=\hbar\omega\bigg(\hat a^\dagger\hat a +\frac{1}{2}\bigg)}
     \label{eq:ho-H}
 \end{align}
 
-The operator $\hat a^\dagger\hat a$ commutes with the Hamiltonian,
+One immediately notices that the operator $\hat a^\dagger\hat a$ commutes with the Hamiltonian,
 \begin{align*}
     [\hat{\mathcal H},\hat a^\dagger\hat a]=0
 \end{align*}
 and, therefore, shares the eigenstates of the Hamiltonian. For the eigenstate $|\phi_n\rangle$ with energy $E_n$, the eigenvalues of $\hat a^\dagger\hat a$ and $\hat a\hat a^\dagger$ are
 \begin{align*}
-    \hat a^\dagger\hat a|\phi_n\rangle &= \bigg(\hat{\mathcal H}-\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle = \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle \\
-    \hat a\hat a^\dagger|\phi_n\rangle &= \bigg(\hat{\mathcal H}+\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle = \bigg(E_n+\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle
+    \hat a^\dagger\hat a|\phi_n\rangle &= \bigg(\frac{\hat{\mathcal H}}{\hbar\omega}-\frac{1}{2}\bigg)|\phi_n\rangle = \bigg(\frac{E_n}{\hbar\omega}-\frac{1}{2}\bigg)|\phi_n\rangle \\
+    \hat a\hat a^\dagger|\phi_n\rangle &= \bigg(\frac{\hat{\mathcal H}}{\hbar\omega}+\frac{1}{2}\bigg)|\phi_n\rangle = \bigg(\frac{E_n}{\hbar\omega}+\frac{1}{2}\bigg)|\phi_n\rangle
 \end{align*}
 
-Regrouping the triple products gives the action of $\hat a$ and $\hat a^\dagger$ on an eigenstate:
+Naturally, one may ask what the operators $\hat a$ and $\hat a^\dagger$ do to an eigenstate. One can answer this by regrouping the triple products:
 \begin{align*}
-    (\hat a \hat a^\dagger) \hat a |\phi_n\rangle &= \hat a(\hat a^\dagger\hat a)|\phi_n\rangle = \hat a \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle = \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)\hat a|\phi_n\rangle \\
-    (\hat a^\dagger \hat a) \hat a^\dagger |\phi_n\rangle &= \bigg(E_n+\frac{1}{2}\hbar\omega\bigg)\hat a^\dagger|\phi_n\rangle
+    (\hat a \hat a^\dagger) \hat a |\phi_n\rangle &= \hat a(\hat a^\dagger\hat a)|\phi_n\rangle = \hat a \bigg(\frac{E_n}{\hbar\omega}-\frac{1}{2}\bigg)|\phi_n\rangle = \bigg(\frac{E_n}{\hbar\omega}-\frac{1}{2}\bigg)\hat a|\phi_n\rangle \\
+    (\hat a^\dagger \hat a) \hat a^\dagger |\phi_n\rangle &= \bigg(\frac{E_n}{\hbar\omega}+\frac{1}{2}\bigg)\hat a^\dagger|\phi_n\rangle
 \end{align*}
-The state $\hat a|\phi_n\rangle$ is, therefore, an eigenstate of $\hat a\hat a^\dagger$, and the state $\hat a^\dagger|\phi_n\rangle$ is an eigenstate of $\hat a^\dagger\hat a$. Both products differ from the Hamiltonian only by a constant, so the two states are also eigenstates of the Hamiltonian, unless they vanish. With the labels
+The state $\hat a|\phi_n\rangle$ is, therefore, an eigenstate of $\hat a\hat a^\dagger$, and the state $\hat a^\dagger|\phi_n\rangle$ is an eigenstate of $\hat a^\dagger\hat a$. Both products are linear in the Hamiltonian, so the two states are also eigenstates of the Hamiltonian, unless they vanish. With the labels
 \begin{align*}
     \hat a|\phi_n\rangle\propto|\phi_m\rangle, \qquad \hat a^\dagger|\phi_n\rangle\propto|\phi_l\rangle
 \end{align*}
 the eigenvalues follow in two ways:
 \begin{align*}
-    (\hat a \hat a^\dagger) |\phi_m\rangle &= \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)|\phi_m\rangle=\bigg(E_m+\frac{1}{2}\hbar\omega\bigg)|\phi_m\rangle \\
-    (\hat a^\dagger \hat a) |\phi_l\rangle &= \bigg(E_n+\frac{1}{2}\hbar\omega\bigg)|\phi_l\rangle=\bigg(E_l-\frac{1}{2}\hbar\omega\bigg)|\phi_l\rangle
+    (\hat a \hat a^\dagger) |\phi_m\rangle &= \bigg(\frac{E_n}{\hbar\omega}-\frac{1}{2}\bigg)|\phi_m\rangle=\bigg(\frac{E_m}{\hbar\omega}+\frac{1}{2}\bigg)|\phi_m\rangle \\
+    (\hat a^\dagger \hat a) |\phi_l\rangle &= \bigg(\frac{E_n}{\hbar\omega}+\frac{1}{2}\bigg)|\phi_l\rangle=\bigg(\frac{E_l}{\hbar\omega}-\frac{1}{2}\bigg)|\phi_l\rangle
 \end{align*}
 which gives
 \begin{align}
@@ -76,8 +76,8 @@ The operator $\hat a$ turns $|\phi_n\rangle$ into a state lower in energy by $\h
 
 Raising and lowering must give vectors of the Hilbert space, whose norms are never negative. The norms of the raised and lowered states are
 \begin{align*}
-    \langle \hat a^\dagger \phi_n|\hat a^\dagger\phi_n\rangle &= \langle\phi_n|\hat a\hat a^\dagger |\phi_n\rangle = E_n+\frac{1}{2}\hbar \omega \\
-    \langle \hat a \phi_n|\hat a\phi_n\rangle &= \langle\phi_n|\hat a^\dagger\hat a|\phi_n\rangle = E_n-\frac{1}{2}\hbar \omega
+    \langle \hat a^\dagger \phi_n|\hat a^\dagger\phi_n\rangle &= \langle\phi_n|\hat a\hat a^\dagger |\phi_n\rangle = \frac{E_n}{\hbar\omega}+\frac{1}{2} \\
+    \langle \hat a \phi_n|\hat a\phi_n\rangle &= \langle\phi_n|\hat a^\dagger\hat a|\phi_n\rangle = \frac{E_n}{\hbar\omega}-\frac{1}{2}
 \end{align*}
 The norm of the lowered state imposes
 \begin{align}
@@ -90,7 +90,7 @@ Repeated lowering decreases the energy in steps of $\hbar\omega$ and must stop b
 \begin{align*}
     \frac{1}{2}\hbar\omega\leq E_0<\frac{3}{2}\hbar\omega
 \end{align*}
-Any energy in this range above the lower end gives the lowered state $\hat a|\phi_0\rangle$ a positive norm and an energy below $\frac{1}{2}\hbar\omega$, which violates Eq.~\eqref{eq:ho-bound}. Only the lower end gives the lowered state a zero norm, so that lowering gives the zero vector and the ladder terminates:
+Any energy in this range above the lower end gives the lowered state $\hat a|\phi_0\rangle$ a positive norm and an energy below $\hbar\omega/2$, which violates Eq.~\eqref{eq:ho-bound}. Only the lower end gives the lowered state a zero norm, so that lowering gives the zero vector and the ladder terminates:
 \begin{align}
     \boxed{E_0=\frac{1}{2}\hbar\omega}
     \label{eq:ho-E0}
@@ -107,28 +107,29 @@ In the position representation, the ground-state condition becomes a first-order
     &\rightarrow -i\hbar \frac{d}{dx} \phi_0 = im\omega x \phi_0 \\
     &\rightarrow \int\frac{d\phi_0}{\phi_0}=-\frac{m\omega}{\hbar}\int x\,dx + C \\
     &\rightarrow \ln\phi_0 = -\frac{m\omega}{2\hbar}x^2+C \\
-    &\rightarrow \phi_0 = Ae^{-\frac{m\omega}{2\hbar}x^2}
+    &\rightarrow \phi_0 = A\exp\!\bigg(-\frac{m\omega x^2}{2\hbar}\bigg)
 \end{align*}
 The normalization fixes the magnitude of the constant $A$:
 \begin{align*}
-    \int_{-\infty}^{\infty}|\phi_0|^2dx &= |A|^2\int_{-\infty}^{\infty}e^{-\frac{m\omega}{\hbar}x^2}dx \\
+    \int_{-\infty}^{\infty}|\phi_0|^2dx &= |A|^2\int_{-\infty}^{\infty}\exp\!\bigg(-\frac{m\omega x^2}{\hbar}\bigg)dx \\
     &= |A|^2\sqrt{\frac{\pi\hbar}{m\omega}} \\
     &=1 \\
     \rightarrow |A| &= \bigg(\frac{m\omega}{\pi\hbar}\bigg)^{1/4}
 \end{align*}
 The ground state is, therefore,
 \begin{align}
-    \boxed{\phi_0(x) = \bigg(\frac{m\omega}{\pi\hbar}\bigg)^{1/4}e^{-\frac{m\omega}{2\hbar}x^2+i\theta}}
+    \boxed{\phi_0(x) = \bigg(\frac{m\omega}{\pi\hbar}\bigg)^{1/4}\exp\!\bigg(-\frac{m\omega x^2}{2\hbar}+i\theta\bigg)}
     \label{eq:ho-phi0}
 \end{align}
-where $\theta$ is the phase of $A$, an arbitrary constant. Substituting the ground state into the Schrödinger equation confirms that the ground state is an eigenstate with energy $\frac{1}{2}\hbar\omega$. The ground-state condition is a first-order differential equation, so the solution is unique up to the constant $A$ and the ground state is nondegenerate. 
+where $\theta$ is the phase of $A$, an arbitrary constant. One can substitute the ground state into the Schrödinger equation to confirm that the ground state is an eigenstate with energy $\hbar\omega/2$. The ground-state condition is a first-order differential equation, so the solution is unique up to the constant $A$ and the ground state is nondegenerate.
 
-We also have the following relation:
+We also have the following relations:
 \begin{align}
-    \hat a^\dagger \hat a |\phi_n\rangle &=n\hbar\omega |\phi_n \\ 
-    \hat a |\phi_n\rangle &=\sqrt{n\hbar\omega}\phi_{n-1} \\
-    \hat a^\dagger |\phi_n\rangle &=\sqrt{(n+1)\hbar\omega}\phi_{n-1} \\  
+    \hat a^\dagger \hat a |\phi_n\rangle &= n|\phi_n\rangle \label{eq:ho-number}\\
+    \hat a |\phi_n\rangle &= \sqrt{n}\,|\phi_{n-1}\rangle \label{eq:ho-lower}\\
+    \hat a^\dagger |\phi_n\rangle &= \sqrt{n+1}\,|\phi_{n+1}\rangle \label{eq:ho-raise-ket}
 \end{align}
+where the phases of the excited states are fixed by Eq.~\eqref{eq:ho-raise-ket}, and the factors $\sqrt{n}$ and $\sqrt{n+1}$ are the square roots of the norms of the lowered and raised states.
 
 \textcolor{red}{From now on, the position is written in the dimensionless form $\xi$, and the normalization constant of the ground state as $\mathcal N$:}
 \begin{align*}
@@ -136,13 +137,13 @@ We also have the following relation:
 \end{align*}
 In the dimensionless position, the raising operator becomes
 \begin{align*}
-    \hat a^\dagger = \frac{1}{\sqrt{2m}}\bigg(-i\hbar\frac{d}{dx}+im\omega x\bigg) = i\sqrt{\frac{\hbar\omega}{2}}\bigg(\xi-\frac{d}{d\xi}\bigg)
+    \hat a^\dagger = \frac{1}{\sqrt{2m\hbar\omega}}\bigg(-i\hbar\frac{d}{dx}+im\omega x\bigg) = \frac{i}{\sqrt{2}}\bigg(\xi-\frac{d}{d\xi}\bigg)
 \end{align*}
-and, by Eq.~\eqref{eq:ho-En}, the norm of the raised state is
+and Eq.~\eqref{eq:ho-raise-ket} gives the recursion
 \begin{align*}
-    \langle \hat a^\dagger \phi_n|\hat a^\dagger\phi_n\rangle = E_n+\frac{1}{2}\hbar\omega = (n+1)\hbar\omega
+    \phi_{n+1}(\xi)=\frac{i}{\sqrt{2(n+1)}}\bigg(\xi-\frac{d}{d\xi}\bigg)\phi_n(\xi)
 \end{align*}
-Dividing the raised state by the square root of this norm and removing the factor $i$ of $\hat a^\dagger$ at each step makes every excited state normalized and real, with the ground-state phase set to zero:
+Each step multiplies the state by the constant phase $i$, so the $n$-th state is a real function times $i^n$. \textcolor{red}{From now on, $\phi_n$ denotes this real function, with the ground-state phase $\theta$ set to zero and the constant phase $i^n$ dropped:}
 \begin{align}
     \boxed{\phi_{n+1}(\xi)=\frac{1}{\sqrt{2(n+1)}}\bigg(\xi-\frac{d}{d\xi}\bigg)\phi_n(\xi)}
     \label{eq:ho-raise}
@@ -150,29 +151,29 @@ Dividing the raised state by the square root of this norm and removing the facto
 
 Three applications of Eq.~\eqref{eq:ho-raise} to the ground state
 \begin{align*}
-    \phi_0(\xi)=\mathcal N e^{-\xi^2/2}
+    \phi_0(\xi)=\mathcal N\exp\!\big(-\xi^2/2\big)
 \end{align*}
 give the first three excited states:
 \begin{align*}
-    \phi_1 &= \frac{1}{\sqrt 2}\bigg(\xi-\frac{d}{d\xi}\bigg)\mathcal N e^{-\xi^2/2}
-    = \frac{\mathcal N}{\sqrt 2}\big(\xi+\xi\big)e^{-\xi^2/2}
-    = \sqrt{2}\,\mathcal N\,\xi\, e^{-\xi^2/2} \\[1ex]
-    \phi_2 &= \frac{1}{\sqrt 4}\bigg(\xi-\frac{d}{d\xi}\bigg)\sqrt{2}\,\mathcal N\,\xi\, e^{-\xi^2/2}
-    = \frac{\mathcal N}{\sqrt 2}\big[\xi^2-\big(1-\xi^2\big)\big]e^{-\xi^2/2}
-    = \frac{\mathcal N}{\sqrt 2}\big(2\xi^2-1\big)e^{-\xi^2/2} \\[1ex]
-    \phi_3 &= \frac{1}{\sqrt 6}\bigg(\xi-\frac{d}{d\xi}\bigg)\frac{\mathcal N}{\sqrt 2}\big(2\xi^2-1\big)e^{-\xi^2/2} \\
-    &= \frac{\mathcal N}{\sqrt{12}}\Big[\xi\big(2\xi^2-1\big)-4\xi+\xi\big(2\xi^2-1\big)\Big]e^{-\xi^2/2} \\
-    &= \frac{\mathcal N}{\sqrt{12}}\big(4\xi^3-6\xi\big)e^{-\xi^2/2}
-    = \frac{\mathcal N}{\sqrt 3}\big(2\xi^3-3\xi\big)e^{-\xi^2/2}
+    \phi_1 &= \frac{1}{\sqrt 2}\bigg(\xi-\frac{d}{d\xi}\bigg)\mathcal N\exp\!\big(-\xi^2/2\big)
+    = \frac{\mathcal N}{\sqrt 2}\big(\xi+\xi\big)\exp\!\big(-\xi^2/2\big)
+    = \sqrt{2}\,\mathcal N\,\xi\exp\!\big(-\xi^2/2\big) \\[1ex]
+    \phi_2 &= \frac{1}{\sqrt 4}\bigg(\xi-\frac{d}{d\xi}\bigg)\sqrt{2}\,\mathcal N\,\xi\exp\!\big(-\xi^2/2\big) \\
+    &= \frac{\mathcal N}{\sqrt 2}\big[\xi^2-\big(1-\xi^2\big)\big]\exp\!\big(-\xi^2/2\big)
+    = \frac{\mathcal N}{\sqrt 2}\big(2\xi^2-1\big)\exp\!\big(-\xi^2/2\big) \\[1ex]
+    \phi_3 &= \frac{1}{\sqrt 6}\bigg(\xi-\frac{d}{d\xi}\bigg)\frac{\mathcal N}{\sqrt 2}\big(2\xi^2-1\big)\exp\!\big(-\xi^2/2\big) \\
+    &= \frac{\mathcal N}{\sqrt{12}}\Big[\xi\big(2\xi^2-1\big)-4\xi+\xi\big(2\xi^2-1\big)\Big]\exp\!\big(-\xi^2/2\big) \\
+    &= \frac{\mathcal N}{\sqrt{12}}\big(4\xi^3-6\xi\big)\exp\!\big(-\xi^2/2\big)
+    = \frac{\mathcal N}{\sqrt 3}\big(2\xi^3-3\xi\big)\exp\!\big(-\xi^2/2\big)
 \end{align*}
 The four states are, therefore,
 \begin{align}
     \boxed{
     \begin{aligned}
-        \phi_0(\xi) &= \mathcal N e^{-\xi^2/2}, &
-        \phi_1(\xi) &= \sqrt{2}\,\mathcal N\,\xi\, e^{-\xi^2/2}, \\
-        \phi_2(\xi) &= \frac{\mathcal N}{\sqrt 2}\big(2\xi^2-1\big)e^{-\xi^2/2}, &
-        \phi_3(\xi) &= \frac{\mathcal N}{\sqrt 3}\big(2\xi^3-3\xi\big)e^{-\xi^2/2}
+        \phi_0(\xi) &= \mathcal N\exp\!\big(-\xi^2/2\big), &
+        \phi_1(\xi) &= \sqrt{2}\,\mathcal N\,\xi\exp\!\big(-\xi^2/2\big), \\
+        \phi_2(\xi) &= \frac{\mathcal N}{\sqrt 2}\big(2\xi^2-1\big)\exp\!\big(-\xi^2/2\big), &
+        \phi_3(\xi) &= \frac{\mathcal N}{\sqrt 3}\big(2\xi^3-3\xi\big)\exp\!\big(-\xi^2/2\big)
     \end{aligned}}
     \label{eq:ho-phi0123}
 \end{align}
@@ -180,7 +181,31 @@ Figure~\ref{fig:ho-wavefunctions} shows the four states, where the state $\phi_n
 
 \begin{figure}[h]
     \centering
-    \includegraphics{ho_wavefunctions.pdf}
+    \fbox{\includegraphics{ho_wavefunctions.pdf}}
     \caption{Ground state $\phi_0$ and first three excited states $\phi_1$, $\phi_2$, $\phi_3$ of the harmonic oscillator from Eq.~\eqref{eq:ho-phi0123}, with $\phi_n$ in units of $(m\omega/\hbar)^{1/4}$.}
     \label{fig:ho-wavefunctions}
 \end{figure}
+
+The polynomials in Eq.~\eqref{eq:ho-phi0123} are, up to normalization, the \textcolor{blue}{Hermite polynomials}
+\begin{align*}
+    H_n(\xi)=(-1)^n\exp\!\big(\xi^2\big)\frac{d^n}{d\xi^n}\exp\!\big(-\xi^2\big)
+\end{align*}
+The raising step acting on any function $f$ can be written as
+\begin{align*}
+    \bigg(\xi-\frac{d}{d\xi}\bigg)f=-\exp\!\big(\xi^2/2\big)\frac{d}{d\xi}\Big[\exp\!\big(-\xi^2/2\big)f\Big]
+\end{align*}
+so $n$ applications of Eq.~\eqref{eq:ho-raise} to the ground state give
+\begin{align*}
+    \phi_n(\xi) &= \frac{\mathcal N}{\sqrt{2^n n!}}(-1)^n\exp\!\big(\xi^2/2\big)\frac{d^n}{d\xi^n}\exp\!\big(-\xi^2\big) \\
+    &= \frac{\mathcal N}{\sqrt{2^n n!}}\exp\!\big(-\xi^2/2\big)\,(-1)^n\exp\!\big(\xi^2\big)\frac{d^n}{d\xi^n}\exp\!\big(-\xi^2\big)
+\end{align*}
+The $n$-th eigenstate is, therefore,
+\begin{align}
+    \boxed{\phi_n(\xi)=\frac{\mathcal N}{\sqrt{2^n n!}}\,H_n(\xi)\exp\!\big(-\xi^2/2\big)}
+    \label{eq:ho-phin}
+\end{align}
+with the first four Hermite polynomials
+\begin{align*}
+    H_0=1, \qquad H_1=2\xi, \qquad H_2=4\xi^2-2, \qquad H_3=8\xi^3-12\xi
+\end{align*}
+which reproduce Eq.~\eqref{eq:ho-phi0123}.
