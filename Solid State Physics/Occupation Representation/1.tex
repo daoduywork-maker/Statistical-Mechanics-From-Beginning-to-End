@@ -1,0 +1,101 @@
+\section{Derivation}
+
+The one-dimensional quantum harmonic oscillator has the following Hamiltonian
+\begin{align}
+    \hat{\mathcal H}=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}+\frac{1}{2}m\omega^2 x^2=\frac{\hat p^2}{2m}+\frac{1}{2}m\omega^2\hat x^2.
+\end{align}
+Naturally, one is tempted to factorize the sum of square like above into 
+\begin{align}
+    \hat{\mathcal H}=\frac{m}{2}\bigg(\frac{\hat p}{m}+i\omega\hat x\bigg)\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg)+\hat C.
+\end{align}
+The operator $\hat C$ exists because $\hat p$ and $\hat x$ don't commute: 
+\begin{align}
+    \frac{m}{2}\bigg(\frac{\hat p}{m}+i\omega\hat x\bigg)\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg)=\hat{\mathcal H}+i\frac{1}{2}\omega[\hat x,\hat p].
+\end{align}
+Therefore, 
+\begin{align}
+    \hat{\mathcal H} = \frac{m}{2}\bigg(\frac{\hat p}{m}+i\omega\hat x\bigg)\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg)-i\frac{1}{2}\omega[\hat x,\hat p].
+\end{align}
+We use the relation: 
+\begin{align}
+    [\hat x,\hat p]\phi &= \bigg[x\bigg(-i\hbar\frac{d}{dx}\bigg)+i\hbar\frac{d}{dx}x\bigg]\phi \notag \\ 
+    &= -i\hbar x \frac{d}{dx}\phi + i\hbar x \frac{d}{dx}\phi + i\hbar \phi \notag \\ 
+    &= i\hbar \phi \notag \\ 
+    \rightarrow [\hat x,\hat p] &= i\hbar.
+\end{align}
+Also, we name 
+\begin{align}
+    \sqrt{\frac{m}{2}}\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg)&=\hat a, \\ 
+    \sqrt{\frac{m}{2}}\bigg(\frac{\hat p}{m}+i\omega\hat x\bigg)&=\hat a^\dagger.
+\end{align}
+So far, we have obtained 
+\begin{align}
+    \hat{\mathcal H}=\hat a^\dagger\hat a +\frac{1}{2}\hbar\omega.
+\end{align}
+One immediately notice that $\hat a^\dagger\hat a$ commute with the Hamiltonian: 
+\begin{align}
+    [\hat{\mathcal H},\hat a^\dagger\hat a]=0.
+\end{align}
+Therefore, $\hat a^\dagger\hat a$ shares the same eigenstate with the Hamiltonian. Its eigenvalue corresponding to the $\phi_n$ state is 
+\begin{align}
+    \hat a^\dagger\hat a|\phi_n\rangle = \bigg(\hat{\mathcal H}-\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle = \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle.
+\end{align}
+Likewise, we can do the same thing with $\hat a\hat a^\dagger$: 
+\begin{align}
+    \hat a\hat a^\dagger|\phi_n\rangle = \bigg(\hat{\mathcal H}+\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle = \bigg(E_n+\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle.
+\end{align}
+Naturally, one may ask what do the operator $\hat a$ and its conjugate $\hat a^\dagger$ do the eigenvectors. We can resolve this using the following trick: 
+\begin{align}
+    \hat a\hat a^\dagger\hat a|\phi_n\rangle &= \hat a \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle \notag \\ 
+    &= (\hat a \hat a^\dagger) \hat a |\phi_n\rangle \notag \\ 
+    \rightarrow (\hat a \hat a^\dagger) \hat a |\phi_n\rangle &= \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)\hat a|\phi_n\rangle.
+\end{align}
+So, $\hat a|\phi_n\rangle$ is an eigenstate of $\hat a\hat a^\dagger$ with eigenvalue $E_n-\frac{1}{2}\hbar\omega$. It also means that $\hat a|\phi_n\rangle$ is an eigenstate of the Hamiltonian. Likewise, we can see that 
+\begin{align}
+    (\hat a^\dagger \hat a) \hat a^\dagger |\phi_n\rangle &= \bigg(E_n+\frac{1}{2}\hbar\omega\bigg)\hat a^\dagger|\phi_n\rangle.
+\end{align}
+We rewrite them as 
+\begin{align}
+    (\hat a \hat a^\dagger) |\phi_m\rangle &= \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)|\phi_m\rangle=\bigg(E_m+\frac{1}{2}\hbar\omega\bigg)|\phi_m\rangle, \\ 
+    (\hat a^\dagger \hat a) |\phi_l\rangle &= \bigg(E_n+\frac{1}{2}\hbar\omega\bigg)|\phi_m\rangle=\bigg(E_l-\frac{1}{2}\hbar\omega\bigg)|\phi_m\rangle.
+\end{align}
+We obtain the relation 
+\begin{align}
+    E_m = E_n-\hbar\omega, \\
+    E_l = E_n+\hbar\omega
+\end{align}
+We can see that the operator $\hat a$ transform state $\phi_n$ into state $\phi_m$ that is lower in energy by $\hbar \omega$, and the operator $\hat a^\dagger$ transform state $\phi_n$ into state $\phi_l$ that is higher in energy by $\hbar \omega$. Therefore, it's reasonable to call them the lower and higher operator for now. 
+
+Next, those operators must always transform an eigenstate into a valid state in Hilbert space. That is their norm must always be larger than zero: 
+\begin{align}
+    \langle \hat a^\dagger \phi_n|\hat a^\dagger\phi_n\rangle = \langle\phi_n|\hat a\hat a^\dagger |\phi_n\rangle = E_n+\frac{1}{2}\hbar \omega 
+\end{align}
+Highering always give a valid state. However, for lowering, 
+\begin{align}
+    \langle \hat a \phi_n|\hat a\phi_n\rangle = \langle\phi_n|\hat a^\dagger\hat a|\phi_n\rangle = E_n-\frac{1}{2}\hbar \omega.
+\end{align}
+This imposes that 
+\begin{align}
+    E_n\geq \frac{1}{2}\hbar \omega.
+\end{align}
+This limits the ground state energy within the range $(\hbar\omega,1/2\hbar\omega]$. For whatever groundstate energy that is not $1/2\hbar\omega$, lowering will give an illegal state. For $E_0=1/2\hbar\omega$, lowering terminate the states into a null state - a trivially valid state. From this ground state, we can construct every others eigenstate by using the highering operator.
+
+We have the groundstate energy equation 
+\begin{align}
+    \bigg(\frac{\hat p}{m}-i\omega\hat x\bigg)\phi_0 = 0 &\rightarrow -i\hbar \frac{d}{dx} \phi_0 = im\omega x \phi_0 \notag\\  
+    &\rightarrow \int\frac{d\phi_0}{\phi_0}=-\frac{m\omega}{\hbar}\int xdx + C \notag\\   
+    &\rightarrow \ln\phi_0 = -\frac{m\omega}{2\hbar}x^2+C \notag\\  
+    &\rightarrow \phi_0 = Ae^{-\frac{m\omega}{2\hbar}x^2}.
+\end{align}
+The constant $A$ is defined by normalization: 
+\begin{align}
+    \int_{-\infty}^{\infty}|\phi_0|^2dx &= |A|^2\int_{-\infty}^{\infty}e^{-\frac{m\omega}{\hbar}x^2}dx \notag\\ 
+    &= |A|^2\sqrt{\frac{\hbar\pi}{m\omega}} \notag\\ 
+    &=1 \notag\\ 
+    \rightarrow |A| &= \bigg(\frac{m\omega}{\pi\hbar}\bigg)^{1/4}
+\end{align}
+Therefore, our ground state is 
+\begin{align}
+    \phi_0(x) = \bigg(\frac{m\omega}{\pi\hbar}\bigg)^{1/4}e^{-\frac{m\omega}{2\hbar}x^2+i\theta}.
+\end{align}
+One can plug this back to the Schrodinger equation to see that it's truly is a solution. One can also apply the highering operator to generate higher energy states 
