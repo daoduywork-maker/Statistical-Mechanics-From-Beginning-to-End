@@ -1,0 +1,31 @@
+%% Standalone figure: ground state and first three excited states of the harmonic oscillator.
+%% Compile with pdflatex; Harmonic Oscillator.tex loads the resulting PDF with \includegraphics.
+%% Dimensionless position xi = x sqrt(m omega/hbar); phi_n in units of (m omega/hbar)^(1/4).
+%% phi_n(xi) = (2^n n! sqrt(pi))^(-1/2) H_n(xi) exp(-xi^2/2), with Hermite polynomials
+%% H_0 = 1, H_1 = 2 xi, H_2 = 4 xi^2 - 2, H_3 = 8 xi^3 - 12 xi.
+\documentclass[11pt]{standalone}   % Crops the page to the drawing; 11pt matches the notes
+\usepackage{amsmath,amssymb}       % Math symbols
+\usepackage{tikz}                  % Drawing
+\usetikzlibrary{arrows.meta}       % Arrow tips
+
+\begin{document}
+\begin{tikzpicture}[>=Stealth, x=0.5cm, y=1.8cm, font=\small]
+    % one panel: #1 = horizontal shift, #2 = vertical shift, #3 = n, #4 = wavefunction, #5 = energy label
+    \newcommand{\panel}[5]{
+        \begin{scope}[shift={(#1,#2)}]
+            \draw[->] (-4.3,0) -- (4.5,0) node[right] {$\xi$};
+            \draw[->] (0,-0.85) -- (0,0.95) node[above] {$\phi_{#3}(\xi)$};
+            \draw[thick, domain=-4:4, samples=161] plot (\x, {#4});
+            \node[anchor=north east] at (4.5,0.95) {$#5$};
+        \end{scope}
+    }
+    % ground state, n = 0
+    \panel{0}{0}{0}{0.7511*exp(-\x*\x/2)}{E_0=\tfrac{1}{2}\hbar\omega}
+    % first excited state, n = 1
+    \panel{11.5}{0}{1}{1.0623*\x*exp(-\x*\x/2)}{E_1=\tfrac{3}{2}\hbar\omega}
+    % second excited state, n = 2
+    \panel{0}{-2.2}{2}{0.2656*(4*\x*\x-2)*exp(-\x*\x/2)}{E_2=\tfrac{5}{2}\hbar\omega}
+    % third excited state, n = 3
+    \panel{11.5}{-2.2}{3}{0.10842*(8*\x*\x*\x-12*\x)*exp(-\x*\x/2)}{E_3=\tfrac{7}{2}\hbar\omega}
+\end{tikzpicture}
+\end{document}
