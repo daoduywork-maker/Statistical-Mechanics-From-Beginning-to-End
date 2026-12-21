@@ -1,7 +1,7 @@
 %% Section 1 of Harmonic Oscillator.tex (Quantum Harmonic Oscillator). Compile Harmonic Oscillator.tex, not this file.
 %% ============================================================
 \section{Derivation}
-%% ============================================================
+\subsection{Factorization of the Hamiltonian}
 
 The one-dimensional quantum harmonic oscillator of mass $m$ and angular frequency $\omega$ has the Hamiltonian
 \begin{align*}
@@ -31,6 +31,7 @@ which holds for every $\phi$, so that
     \label{eq:ho-xp}
 \end{align}
 
+\subsection{Raising and Lowering Operators}
 The two factors define the operators
 \begin{align*}
     \hat a&=\sqrt{\frac{m}{2}}\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg) \\
@@ -120,17 +121,14 @@ The ground state is, therefore,
     \boxed{\phi_0(x) = \bigg(\frac{m\omega}{\pi\hbar}\bigg)^{1/4}e^{-\frac{m\omega}{2\hbar}x^2+i\theta}}
     \label{eq:ho-phi0}
 \end{align}
-where $\theta$ is the phase of $A$, an arbitrary constant. Substituting the ground state into the Schrödinger equation confirms that the ground state is an eigenstate with energy $\frac{1}{2}\hbar\omega$.
+where $\theta$ is the phase of $A$, an arbitrary constant. Substituting the ground state into the Schrödinger equation confirms that the ground state is an eigenstate with energy $\frac{1}{2}\hbar\omega$. The ground-state condition is a first-order differential equation, so the solution is unique up to the constant $A$ and the ground state is nondegenerate. 
 
-The ground-state condition is a first-order differential equation, so the solution is unique up to the constant $A$ and the ground state is nondegenerate. Repeated lowering of any eigenstate $|\phi\rangle$ ends, by the argument above, at a state that satisfies the ground-state condition:
-\begin{align*}
-    \hat a^k|\phi\rangle\propto|\phi_0\rangle
-\end{align*}
-Each lowering is undone by a raising up to a nonzero factor, because $\hat a^\dagger\hat a$ multiplies an eigenstate only by the eigenvalue, which is positive above the ground state. Raising both sides $k$ times gives
-\begin{align*}
-    |\phi\rangle\propto\big(\hat a^\dagger\big)^k|\phi_0\rangle
-\end{align*}
-Every eigenstate is, therefore, a raised ground state, and Eq.~\eqref{eq:ho-En} is the complete spectrum.
+We also have the following relation:
+\begin{align}
+    \hat a^\dagger \hat a |\phi_n\rangle &=n\hbar\omega |\phi_n \\ 
+    \hat a |\phi_n\rangle &=\sqrt{n\hbar\omega}\phi_{n-1} \\
+    \hat a^\dagger |\phi_n\rangle &=\sqrt{(n+1)\hbar\omega}\phi_{n-1} \\  
+\end{align}
 
 \textcolor{red}{From now on, the position is written in the dimensionless form $\xi$, and the normalization constant of the ground state as $\mathcal N$:}
 \begin{align*}
