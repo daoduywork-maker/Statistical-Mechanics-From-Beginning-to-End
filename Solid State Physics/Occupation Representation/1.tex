@@ -7,7 +7,7 @@ The one-dimensional quantum harmonic oscillator of mass $m$ and angular frequenc
 \begin{align*}
     \hat{\mathcal H}=-\frac{\hbar^2}{2m}\frac{d^2}{dx^2}+\frac{1}{2}m\omega^2 x^2=\frac{\hat p^2}{2m}+\frac{1}{2}m\omega^2\hat x^2
 \end{align*}
-The sum of two squares suggests the factorization
+Naturally, one is tempted to factorize the sum of two squares as
 \begin{align*}
     \hat{\mathcal H}=\frac{m}{2}\bigg(\frac{\hat p}{m}+i\omega\hat x\bigg)\bigg(\frac{\hat p}{m}-i\omega\hat x\bigg)+\hat C
 \end{align*}
@@ -42,7 +42,7 @@ where $\hat a^\dagger$ is the Hermitian conjugate of $\hat a$ because $\hat x$ a
     \label{eq:ho-H}
 \end{align}
 
-The operator $\hat a^\dagger\hat a$ commutes with the Hamiltonian,
+One immediately notices that the operator $\hat a^\dagger\hat a$ commutes with the Hamiltonian,
 \begin{align*}
     [\hat{\mathcal H},\hat a^\dagger\hat a]=0
 \end{align*}
@@ -52,7 +52,7 @@ and, therefore, shares the eigenstates of the Hamiltonian. For the eigenstate $|
     \hat a\hat a^\dagger|\phi_n\rangle &= \bigg(\hat{\mathcal H}+\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle = \bigg(E_n+\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle
 \end{align*}
 
-Regrouping the triple products gives the action of $\hat a$ and $\hat a^\dagger$ on an eigenstate:
+Naturally, one may ask what the operators $\hat a$ and $\hat a^\dagger$ do to an eigenstate. One can answer this by regrouping the triple products:
 \begin{align*}
     (\hat a \hat a^\dagger) \hat a |\phi_n\rangle &= \hat a(\hat a^\dagger\hat a)|\phi_n\rangle = \hat a \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)|\phi_n\rangle = \bigg(E_n-\frac{1}{2}\hbar\omega\bigg)\hat a|\phi_n\rangle \\
     (\hat a^\dagger \hat a) \hat a^\dagger |\phi_n\rangle &= \bigg(E_n+\frac{1}{2}\hbar\omega\bigg)\hat a^\dagger|\phi_n\rangle
@@ -120,7 +120,7 @@ The ground state is, therefore,
     \boxed{\phi_0(x) = \bigg(\frac{m\omega}{\pi\hbar}\bigg)^{1/4}e^{-\frac{m\omega}{2\hbar}x^2+i\theta}}
     \label{eq:ho-phi0}
 \end{align}
-where $\theta$ is the phase of $A$, an arbitrary constant. Substituting the ground state into the Schrödinger equation confirms that the ground state is an eigenstate with energy $\frac{1}{2}\hbar\omega$.
+where $\theta$ is the phase of $A$, an arbitrary constant. One can substitute the ground state into the Schrödinger equation to confirm that the ground state is an eigenstate with energy $\frac{1}{2}\hbar\omega$.
 
 The ground-state condition is a first-order differential equation, so the solution is unique up to the constant $A$ and the ground state is nondegenerate. Repeated lowering of any eigenstate $|\phi\rangle$ ends, by the argument above, at a state that satisfies the ground-state condition:
 \begin{align*}
