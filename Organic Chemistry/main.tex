@@ -47,6 +47,20 @@
 % ---------- Equation numbering ----------
 \numberwithin{equation}{section}   % Equation counter resets in each section and displays as section.equation, e.g. (2.3)
 
+% \newman{back rotation (deg)}{F1}{F2}{F3}{B1}{B2}{B3}
+% Front bonds (F) meet at the centre at 90, 210, 330 deg; back bonds (B) start at the circle,
+% turned by #1 relative to the front: 60 = staggered, ~15 = eclipsed (offset so both show).
+\newcommand{\newman}[7]{%
+  \begin{tikzpicture}[baseline=(c.base),line width=0.6pt]
+    \node (c) at (0,0) {};
+    \draw (0,0) circle (0.45);
+    \foreach \a/\l in {90/#2,210/#3,330/#4}
+      {\draw (0,0) -- (\a:1.0); \node at (\a:1.3) {\small\l};}
+    \foreach \a/\l in {90/#5,210/#6,330/#7}
+      {\pgfmathsetmacro\b{\a+#1}
+       \draw (\b:0.45) -- (\b:1.0); \node at (\b:1.45) {\small\l};}
+  \end{tikzpicture}}
+  
 % ---------- Title block ----------
 \title{Organic Chemistry}
 \author{Duy M. Dao}
